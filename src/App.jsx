@@ -9,7 +9,6 @@ import styled from 'styled-components';
 import FAQSection from './components/FAQSection';
 import Services from './components/Services';
 
-// Wrapper to ensure the starry background is behind the content
 const AppContainer = styled.div`
   position: relative;
   z-index: 1; /* Ensure the app content is above the background */

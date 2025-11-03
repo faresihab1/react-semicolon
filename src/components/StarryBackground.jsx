@@ -9,18 +9,15 @@ const StarryBackground = () => {
     const width = mountRef.current.clientWidth;
     const height = mountRef.current.clientHeight;
 
-    // Scene setup
     const scene = new THREE.Scene();
     const camera = new THREE.PerspectiveCamera(75, width / height, 0.1, 1000);
     camera.position.z = 5;
 
-    // Renderer setup
     const renderer = new THREE.WebGLRenderer({ antialias: true });
     renderer.setSize(width, height);
-    renderer.setClearColor(0x000000, 1); // Ensures the background is black
+    renderer.setClearColor(0x000000, 1); 
     mountRef.current.appendChild(renderer.domElement);
 
-    // Starfield
     const starGeometry = new THREE.BufferGeometry();
     const starMaterial = new THREE.PointsMaterial({ color: 0xffffff, size: 0.5 });
 
@@ -61,7 +58,6 @@ const StarryBackground = () => {
 
     window.addEventListener('resize', handleResize);
 
-    // Cleanup on unmount
     return () => {
       mountRef.current.removeChild(renderer.domElement);
       window.removeEventListener('resize', handleResize);

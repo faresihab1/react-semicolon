@@ -36,7 +36,7 @@ const FAQQuestion = styled.h3`
   display: flex;
   justify-content: space-between;
   align-items: center;
-  cursor: pointer; /* Ensure cursor is set to pointer */
+  cursor: pointer; 
   transition: color 0.3s ease; /* Add transition for better visual feedback */
   
   &:hover {

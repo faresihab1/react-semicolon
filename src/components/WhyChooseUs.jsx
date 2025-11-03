@@ -1,7 +1,7 @@
 import React, { useEffect, useRef } from 'react';
 import styled from 'styled-components';
 import { gsap } from 'gsap';
-import StarryBackground from './StarryBackground'; // Import the StarryBackground component
+import StarryBackground from './StarryBackground'; 
 
 const SectionContainer = styled.section`
   padding: 100px 20px;
@@ -92,7 +92,7 @@ const Glow = styled.div`
   position: absolute;
   top: 50%;
   left: 50%;
-  width: 200px; /* Adjust size to suit the glow effect */
+  width: 200px; 
   height: 200px;
   border-radius: 50%;
   background: radial-gradient(circle, rgba(255,255,255,0.6) 0%, rgba(255,255,255,0) 70%);
